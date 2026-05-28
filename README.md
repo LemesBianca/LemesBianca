@@ -1,16 +1,34 @@
-## Hi there 👋
+## Olá! Eu sou a Bianca 👋
 
-<!--
-**LemesBianca/LemesBianca** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+* Desenvolvedora Full Stack em formação
+* Estudante de Jogos Digitais
+* Atualmente participando do desenvolvimento de um sistema de gestão para abrigo animal
 
-Here are some ideas to get you started:
+## Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* JavaScript
+* TypeScript
+* React
+* Next.js
+* PostgreSQL
+* Prisma
+* HTML
+* CSS
+* Git & GitHub
+
+## Atualmente estudando
+
+* APIs REST
+* Arquitetura Full Stack
+* Banco de Dados
+* Autenticação
+* Desenvolvimento de Sistemas Web
+
+## Objetivos
+
+Buscando evoluir como desenvolvedora full stack, criando aplicações reais, aprendendo novas tecnologias e construindo projetos cada vez mais completos.
+
+## Contato
+
+* LinkedIn: [www.linkedin.com/in/bianca-lemess](http://www.linkedin.com/in/bianca-lemess)
+
