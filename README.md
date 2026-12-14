@@ -1,34 +1,40 @@
-## Olá! Eu sou a Bianca 👋
+# Hi! I'm Bianca Lemes
 
-* Desenvolvedora Full Stack em formação
-* Estudante de Jogos Digitais
-* Atualmente participando do desenvolvimento de um sistema de gestão para abrigo animal
+**Game Developer | Unity & C#**
 
-## Tecnologias
+I'm a game developer with nearly 2 years of hands-on experience developing games with Unity and C#. I focus on gameplay programming, game systems, mechanics and interactive experiences.
 
-* JavaScript
-* TypeScript
-* React
-* Next.js
-* PostgreSQL
-* Prisma
-* HTML
-* CSS
-* Git & GitHub
+I enjoy turning ideas into functional game systems, solving technical challenges and building complete gameplay experiences.
 
-## Atualmente estudando
+I'm also experienced in software development, working with web technologies, APIs and databases.
 
-* APIs REST
-* Arquitetura Full Stack
-* Banco de Dados
-* Autenticação
-* Desenvolvimento de Sistemas Web
+## Game Development
 
-## Objetivos
+- Unity & C#
+- Gameplay Programming
+- Game Systems & Mechanics
+- Game Architecture
+- UI Implementation
+- 2D Game Development
+- Git & Version Control
 
-Buscando evoluir como desenvolvedora full stack, criando aplicações reais, aprendendo novas tecnologias e construindo projetos cada vez mais completos.
+## Technologies
 
-## Contato
+- **Game Development:** Unity, C#, Godot, GDScript
+- **Web Development:** React, Next.js, TypeScript, JavaScript
+- **Databases:** PostgreSQL, Prisma, Supabase
+- **Tools:** Git, GitHub, Aseprite, Photoshop
 
-* LinkedIn: [www.linkedin.com/in/bianca-lemess](http://www.linkedin.com/in/bianca-lemess)
+## Projects
+
+I'm currently developing and documenting independent game projects, focusing on gameplay systems, mechanics, progression and technical implementation.
+
+## Other Experience
+
+I've also contributed to the development of a real-world management system for animal protection organizations, working with React, Next.js, TypeScript, APIs and PostgreSQL.
+
+## Contact
+
+- **LinkedIn:** [linkedin.com/in/bianca-lemess](https://www.linkedin.com/in/bianca-lemess/)
+- **Portfolio:** https://portfolio-six-psi-h81ubitqb7.vercel.app/
 
